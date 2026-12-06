@@ -1,13 +1,13 @@
 <div align="center">
 
-# Hi, I'm Devin Molina
+# Hi, I'm John Devinrey Molina
 
 **Software Developer & IT Automation Specialist**  
 BSIT Student @ CIT-U • Alliance Scholar • Cebu City, Philippines
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=cloudflare&logoColor=white)](https://your-portfolio-url.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://linkedin.com/in/your-linkedin)
-[![Email](https://img.shields.io/badge/Email-F59E0B?style=for-the-badge&logo=gmail&logoColor=0F172A)](mailto:your-email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/devinrey/)
+[![Email](https://img.shields.io/badge/Email-F59E0B?style=for-the-badge&logo=gmail&logoColor=0F172A)](mailto:johndevinreymolina@gmail.com)
 
 </div>
 
@@ -16,7 +16,7 @@ BSIT Student @ CIT-U • Alliance Scholar • Cebu City, Philippines
 ### About Me
 - Building full-stack web/mobile applications and enterprise automation systems with a focus on clean architecture (**MVC, MVP, Vertical Slicing**) and **KISS-aligned** interfaces.
 - Working part-time in **IT Support & Automation** at **Alliance Software, Inc.**, shipping internal Power Platform tools and automated workflows.
-- Third-year **B.S. in Information Technology** student at **Cebu Institute of Technology - University (CIT-U)** and an **Alliance Scholar**.
+- Third-year **B.S. in Information Technology** student at **Cebu Institute of Technology - University (CIT-U)** and an **Alliance Software Inc. Scholar**.
 - Driven by logic, mathematics, AI, and collaborative hackathons (member of **Baliktad-Nga-Bubble-Sort**).
 
 ---
